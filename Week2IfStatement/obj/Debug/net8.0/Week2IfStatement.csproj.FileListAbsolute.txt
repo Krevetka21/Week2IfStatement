@@ -1,0 +1,14 @@
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\bin\Debug\net8.0\Week2IfStatement.exe
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\bin\Debug\net8.0\Week2IfStatement.deps.json
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\bin\Debug\net8.0\Week2IfStatement.runtimeconfig.json
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\bin\Debug\net8.0\Week2IfStatement.dll
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\bin\Debug\net8.0\Week2IfStatement.pdb
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.AssemblyInfoInputs.cache
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.AssemblyInfo.cs
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.csproj.CoreCompileInputs.cache
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.dll
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\refint\Week2IfStatement.dll
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.pdb
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\Week2IfStatement.genruntimeconfig.cache
+C:\Users\polju\Source\Repos\Week2IfStatement\Week2IfStatement\obj\Debug\net8.0\ref\Week2IfStatement.dll
